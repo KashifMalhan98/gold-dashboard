@@ -1,13 +1,13 @@
 {
   "short": "MIXED",
-  "msg": "Price bounced, but other indicators do not confirm it. Do not chase it.",
+  "msg": "Some indicators support stabilisation; others remain inconclusive or disagree.",
   "trend": "Gold is up 2.9% over the last 2 weeks; it has stopped making new lows.",
-  "verdict": "REBOUND UNCONFIRMED: price alone is not enough",
-  "overall": 0.5416666666666666,
+  "verdict": "IMPROVING: keep watching",
+  "overall": 0.5909090909090909,
   "improving": 4,
-  "scored": 12,
+  "scored": 11,
   "total": 12,
-  "confirmed": 1,
+  "confirmed": 2,
   "needed": 3,
   "groups": [
     {
@@ -30,8 +30,8 @@
     },
     {
       "name": "India-specific",
-      "score": 0.5,
-      "n": 3,
+      "score": 0.75,
+      "n": 2,
       "total": 3
     },
     {
@@ -557,18 +557,13 @@
       "group": "India-specific",
       "latest": null,
       "change": null,
-      "score": 0.0,
+      "score": null,
       "why": "Clarity on import duty",
       "fmt": "text",
       "chg_fmt": "none",
       "note": "Auto-read from news headlines (keyword heuristic). Override in config.json",
       "spark": [],
-      "headlines": [
-        "Gold customs tariff value revised from December 1, 2026: CBIC sets rate at US$1,169 per 10 grams for specified imports - Livemint",
-        "India more than doubles gold and silver import tariffs to 15%, effort to prop up the rupee - investingLive",
-        "Gold seizures fall 76 per cent in two years as duty cut curbs smuggling - The New Indian Express",
-        "Dubai Gold vs India: How the 20g and 40g Duty-Free Rules Affect Your Savings - https://ascendants.in/"
-      ],
+      "headlines": [],
       "excluded": false
     },
     {
@@ -761,7 +756,7 @@
   },
   "n_all": 14,
   "n_excluded": 2,
-  "n_nodata": 0,
+  "n_nodata": 1,
   "as_of": "2026-12-11",
   "lead_lag": [
     {
@@ -1115,18 +1110,19 @@
     ],
     "critical_stale": [],
     "failed_sources": [
-      "FAIL spot gold XAUUSD=X: ValueError: empty series"
+      "FAIL spot gold XAUUSD=X: ValueError: empty series",
+      "FAIL policy news (Google News RSS): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=India+gold+import+duty+when%3A14d&hl=en-IN&gl=IN&ceid=IN%3Aen"
     ]
   },
   "diagnostics": {
-    "available": 12,
-    "missing": 0,
+    "available": 11,
+    "missing": 1,
     "excluded": 2,
     "bullish": 4,
-    "bearish": 3,
+    "bearish": 2,
     "neutral": 5,
     "groups_available": 5,
-    "groups_confirmed": 1,
+    "groups_confirmed": 2,
     "conflicting": true,
     "note": "Signal strength and data reliability are separate. Missing or stale inputs can materially weaken interpretation."
   },
@@ -1666,7 +1662,7 @@
     "helps": 0,
     "tested": 8
   },
-  "updated_utc": "2026-12-12 17:10",
+  "updated_utc": "2026-12-12 23:32",
   "log": [
     "OK   gold GC=F",
     "FAIL spot gold XAUUSD=X: ValueError: empty series",
@@ -1687,7 +1683,7 @@
     "OK   Asia vs US session gold (hourly)",
     "OK   CFTC managed money + OI",
     "OK   global ETF GLD shares outstanding (daily snapshot)",
-    "OK   policy news (Google News RSS)",
+    "FAIL policy news (Google News RSS): HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=India+gold+import+duty+when%3A14d&hl=en-IN&gl=IN&ceid=IN%3Aen",
     "OK   IBJA official rates (ibjarates.com)",
     "OK   Reuters Asia Gold headlines",
     "OK   data quality report",
