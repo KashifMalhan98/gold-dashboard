@@ -567,7 +567,7 @@
         "Gold customs tariff value revised from December 1, 2026: CBIC sets rate at US$1,169 per 10 grams for specified imports - Livemint",
         "India more than doubles gold and silver import tariffs to 15%, effort to prop up the rupee - investingLive",
         "Gold seizures fall 76 per cent in two years as duty cut curbs smuggling - The New Indian Express",
-        "Gold smuggling seizures rise after import duty hike: Why are more illegal shipments being caught across India now? - Livemint"
+        "Dubai Gold vs India: How the 20g and 40g Duty-Free Rules Affect Your Savings - https://ascendants.in/"
       ],
       "excluded": false
     },
@@ -766,13 +766,13 @@
   "lead_lag": [
     {
       "label": "Asia-session gold return",
-      "n": 233,
-      "same": 0.52,
+      "n": 234,
+      "same": 0.51,
       "nxt": 0.06
     },
     {
       "label": "Shanghai premium change",
-      "n": 235,
+      "n": 236,
       "same": 0.36,
       "nxt": -0.41
     }
@@ -1666,7 +1666,7 @@
     "helps": 0,
     "tested": 8
   },
-  "updated_utc": "2026-12-12 05:53",
+  "updated_utc": "2026-12-12 17:10",
   "log": [
     "OK   gold GC=F",
     "FAIL spot gold XAUUSD=X: ValueError: empty series",
