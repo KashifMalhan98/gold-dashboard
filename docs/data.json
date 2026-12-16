@@ -1,13 +1,13 @@
 {
   "short": "MIXED",
   "msg": "Some indicators support stabilisation; others remain inconclusive or disagree.",
-  "trend": "Gold is up 2.2% over the last 2 weeks; it has stopped making new lows.",
+  "trend": "Gold is up 0.6% over the last 2 weeks; it has stopped making new lows.",
   "verdict": "IMPROVING: keep watching",
   "overall": 0.5416666666666666,
-  "improving": 4,
+  "improving": 5,
   "scored": 12,
   "total": 12,
-  "confirmed": 1,
+  "confirmed": 2,
   "needed": 3,
   "groups": [
     {
@@ -30,13 +30,13 @@
     },
     {
       "name": "India-specific",
-      "score": 0.5,
+      "score": 0.6666666666666666,
       "n": 3,
       "total": 3
     },
     {
       "name": "Asia (early read)",
-      "score": 0.5,
+      "score": 0.3333333333333333,
       "n": 3,
       "total": 3
     }
@@ -46,15 +46,14 @@
       "key": "gold",
       "name": "Gold price",
       "group": "Price & positioning",
-      "latest": 3709.0,
-      "change": 0.02241090771629617,
+      "latest": 3702.89990234375,
+      "change": 0.006359533182157984,
       "score": 0.5,
       "why": "Stops making lower lows and holds a recovery",
       "fmt": "usd",
       "chg_fmt": "pct",
       "note": "",
       "spark": [
-        4142.6001,
         4150.0,
         4060.3999,
         4007.8999,
@@ -93,7 +92,8 @@
         3745.8,
         3743.7,
         3689.6001,
-        3709.0
+        3738.1001,
+        3702.8999
       ],
       "excluded": false
     },
@@ -101,15 +101,14 @@
       "key": "dxy",
       "name": "US dollar",
       "group": "Dollar & rates",
-      "latest": 105.9729995727539,
-      "change": 0.011965224765515536,
+      "latest": 106.00700378417969,
+      "change": 0.011131319029503706,
       "score": 0,
       "why": "Sustained weakening",
       "fmt": "num2",
       "chg_fmt": "pct",
       "note": "",
       "spark": [
-        101.73,
         101.78,
         101.61,
         101.81,
@@ -148,7 +147,8 @@
         105.67,
         105.51,
         105.92,
-        105.973
+        105.92,
+        106.007
       ],
       "excluded": false
     },
@@ -157,14 +157,13 @@
       "name": "US real yields",
       "group": "Dollar & rates",
       "latest": 2.77,
-      "change": -0.10999999999999988,
+      "change": -0.14000000000000012,
       "score": 1,
       "why": "Falling rather than rising",
       "fmt": "pct2",
       "chg_fmt": "pp",
       "note": "",
       "spark": [
-        2.77,
         2.76,
         2.64,
         2.66,
@@ -203,6 +202,7 @@
         2.8,
         2.79,
         2.78,
+        2.77,
         2.77
       ],
       "excluded": false
@@ -221,7 +221,6 @@
       "spark": [
         107089.0,
         107089.0,
-        107089.0,
         104206.0,
         104206.0,
         104206.0,
@@ -256,6 +255,7 @@
         92294.0,
         92294.0,
         92294.0,
+        98851.0,
         98851.0,
         98851.0,
         98851.0
@@ -276,7 +276,6 @@
       "spark": [
         396345.0,
         396345.0,
-        396345.0,
         402279.0,
         402279.0,
         402279.0,
@@ -311,6 +310,7 @@
         349733.0,
         349733.0,
         349733.0,
+        352525.0,
         352525.0,
         352525.0,
         352525.0
@@ -350,7 +350,7 @@
         null,
         null,
         null,
-        null,
+        260.3,
         260.3,
         260.3,
         260.3,
@@ -431,15 +431,14 @@
       "key": "fx",
       "name": "USD/INR",
       "group": "India-specific",
-      "latest": 92.18289947509766,
-      "change": -0.005871011678258098,
+      "latest": 91.95999908447266,
+      "change": -0.006292239283003154,
       "score": 1,
       "why": "No sudden rupee weakness",
       "fmt": "num2",
       "chg_fmt": "pct",
       "note": "",
       "spark": [
-        94.9936,
         94.7164,
         94.3123,
         94.7113,
@@ -478,7 +477,8 @@
         92.4976,
         92.746,
         92.381,
-        92.1829
+        92.1829,
+        91.96
       ],
       "excluded": false
     },
@@ -486,15 +486,14 @@
       "key": "gvz",
       "name": "Gold volatility (added)",
       "group": "Price & positioning",
-      "latest": 29.149999618530273,
-      "change": -0.016531706518499223,
-      "score": 1,
+      "latest": 30.579999923706055,
+      "change": 0.021717327494242378,
+      "score": 0.5,
       "why": "Calming: below 1-month average, not rising",
       "fmt": "num1",
       "chg_fmt": "pct",
       "note": "",
       "spark": [
-        21.83,
         21.36,
         24.15,
         24.34,
@@ -533,7 +532,8 @@
         30.9,
         29.47,
         30.58,
-        29.15
+        30.58,
+        30.58
       ],
       "excluded": true
     },
@@ -541,9 +541,9 @@
       "key": "ibja_prem",
       "name": "India price vs world price (IBJA)",
       "group": "India-specific",
-      "latest": -0.004672540407432757,
-      "change": 0.0006425905181947304,
-      "score": 0.5,
+      "latest": -0.012420895325015446,
+      "change": -0.005556093415871421,
+      "score": 1,
       "why": "India's official price not stretched versus the world price",
       "fmt": "pct1",
       "chg_fmt": "pct",
@@ -565,9 +565,9 @@
       "spark": [],
       "headlines": [
         "India's official gold imports fall 40% to $25 billion in seven months after import duty hike, but unoffic - The Times of India",
-        "Gold seizures fall 76 per cent in two years as duty cut curbs smuggling - The New Indian Express",
         "Gold duty hike backfires? Unofficial imports estimated at $6 bn in Q3 - Business Standard",
-        "Illegal gold rush: seizures of smuggled gold jump after duty hike - The Hindu"
+        "Gold seizures fall 76 per cent in two years as duty cut curbs smuggling - The New Indian Express",
+        "Call to raise GST on gold: Kotak flags unofficial import surge as higher customs duty fails to check demand - Livemint"
       ],
       "excluded": false
     },
@@ -575,54 +575,54 @@
       "key": "asia_cum",
       "name": "Asia-session gold (early read)",
       "group": "Asia (early read)",
-      "latest": 0.03664629626230831,
-      "change": -0.02510780249143163,
+      "latest": 0.008334067687917335,
+      "change": -0.0336708772156491,
       "score": 0,
       "why": "Gold bid during Tokyo/Shanghai/HK hours",
       "fmt": "pct1",
       "chg_fmt": "pct",
       "note": "Sum of last 10 Asia-session returns (00-08 UTC)",
       "spark": [
-        0.1081,
-        0.1105,
-        0.1011,
-        0.098,
-        0.1011,
-        0.099,
-        0.0946,
-        0.0867,
-        0.0779,
-        0.0793,
-        0.0688,
-        0.0903,
-        0.1048,
-        0.0973,
-        0.1049,
-        0.0984,
-        0.1034,
-        0.1,
-        0.1046,
-        0.0935,
-        0.0956,
+        0.0856,
+        0.0762,
+        0.0731,
         0.0761,
-        0.0755,
-        0.0648,
-        0.0739,
-        0.0712,
-        0.0639,
-        0.0639,
-        0.0533,
-        0.0618,
-        0.0667,
-        0.0727,
-        0.0465,
-        0.0354,
-        0.0361,
-        0.0409,
-        0.0256,
-        0.0347,
-        0.0247,
-        0.0366
+        0.074,
+        0.0696,
+        0.0617,
+        0.0529,
+        0.0543,
+        0.0439,
+        0.0654,
+        0.0798,
+        0.0724,
+        0.08,
+        0.0735,
+        0.0785,
+        0.0751,
+        0.0795,
+        0.0684,
+        0.0707,
+        0.0512,
+        0.0505,
+        0.0398,
+        0.0491,
+        0.0464,
+        0.0391,
+        0.0391,
+        0.0286,
+        0.0371,
+        0.042,
+        0.0479,
+        0.0216,
+        0.0107,
+        0.0115,
+        0.0163,
+        0.001,
+        0.0101,
+        0.0001,
+        0.0121,
+        0.0083
       ],
       "excluded": false
     },
@@ -630,15 +630,14 @@
       "key": "sh_prem",
       "name": "Shanghai premium (added)",
       "group": "Asia (early read)",
-      "latest": 9.857190558902857,
-      "change": 15.149452369058963,
+      "latest": -1.3915774822426101,
+      "change": 37.77191457567824,
       "score": 1,
       "why": "Premium rising / back above zero = Chinese physical demand returning",
       "fmt": "usd1",
       "chg_fmt": "usd",
       "note": "SGE Au99.99 vs international, US$/oz, approximate",
       "spark": [
-        -6.3445,
         -16.3117,
         39.7531,
         16.333,
@@ -677,7 +676,8 @@
         33.8863,
         -64.2921,
         24.8324,
-        9.8572
+        -19.2429,
+        -1.3916
       ],
       "excluded": false
     },
@@ -685,15 +685,14 @@
       "key": "cnh",
       "name": "Yuan (USD/CNY, added)",
       "group": "Asia (early read)",
-      "latest": 6.678100109100342,
-      "change": 0.0018001655957782248,
-      "score": 0.5,
+      "latest": 6.709400177001953,
+      "change": 0.00525897580213841,
+      "score": 0,
       "why": "Yuan stable or strengthening supports Chinese gold buying",
       "fmt": "num4",
       "chg_fmt": "pct",
       "note": "",
       "spark": [
-        6.6909,
         6.6779,
         6.6779,
         6.6779,
@@ -732,25 +731,26 @@
         6.6739,
         6.6781,
         6.6781,
-        6.6781
+        6.6781,
+        6.7094
       ],
       "excluded": false
     }
   ],
-  "parity": 130206.60060263026,
+  "parity": 129678.12836016978,
   "rates": {
-    "gold_usd": 3709.0,
-    "usdinr": 92.18289947509766,
+    "gold_usd": 3702.89990234375,
+    "usdinr": 91.95999908447266,
     "source": "gold futures",
-    "base24": 10992.536986292129,
-    "p24_ex": 12641.417534235947,
-    "p22_ex": 11550.454676039382,
-    "p22_gst": 11896.968316320565,
-    "p22_all": 11896.968316320565,
+    "base24": 10947.921347418302,
+    "p24_ex": 12590.109549531046,
+    "p22_ex": 11458.895497158692,
+    "p22_gst": 11802.662362073454,
+    "p22_all": 11802.662362073454,
     "duty": 0.15,
     "gst": 0.03,
     "making": 0.0,
-    "local_premium": -0.0025116532422941318,
+    "local_premium": -0.0063858307010854765,
     "calibrated": true,
     "ibja": {
       "date": "2026-12-15",
@@ -762,17 +762,17 @@
   "n_all": 14,
   "n_excluded": 2,
   "n_nodata": 0,
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "lead_lag": [
     {
       "label": "Asia-session gold return",
-      "n": 231,
+      "n": 234,
       "same": 0.51,
       "nxt": 0.06
     },
     {
       "label": "Shanghai premium change",
-      "n": 235,
+      "n": 236,
       "same": 0.36,
       "nxt": -0.4
     }
@@ -822,49 +822,49 @@
     }
   ],
   "context": {
-    "gold": 3709.0,
-    "from_high": -0.30260979465543913,
-    "range_pos": 0.10737664872781476,
-    "vs50": -0.05421208348044804,
-    "vs200": -0.14397640581497562,
-    "inr": 11550.454676039382,
-    "inr_chg10": 0.0214535008858332,
-    "inr_pos": 0.1533159325450091
+    "gold": 3702.89990234375,
+    "from_high": -0.30375677453063843,
+    "range_pos": 0.10399334442595674,
+    "vs50": -0.053570941403968564,
+    "vs200": -0.14400956834017686,
+    "inr": 11458.895497158692,
+    "inr_chg10": 0.00021207044100557404,
+    "inr_pos": 0.1433190233486023
   },
   "drivers": [
     {
       "name": "US 2-year yield (rate-hike pressure)",
       "unit": "%",
       "latest": 4.67,
-      "change": -0.16999999999999993,
+      "change": -0.1900000000000004,
       "absolute": true
     },
     {
       "name": "10-yr breakeven inflation",
       "unit": "%",
       "latest": 2.07,
-      "change": -0.10999999999999988,
+      "change": -0.0900000000000003,
       "absolute": true
     },
     {
       "name": "Oil (WTI, US$)",
       "unit": "$",
-      "latest": 76.68000030517578,
-      "change": -0.11260274209663279,
+      "latest": 76.37000274658203,
+      "change": -0.12208294491303373,
       "absolute": false
     },
     {
       "name": "S&P 500",
       "unit": "",
-      "latest": 6893.4599609375,
-      "change": -0.06897979807438792,
+      "latest": 6984.580078125,
+      "change": -0.05629848170378515,
       "absolute": false
     },
     {
       "name": "VIX (equity stress)",
       "unit": "",
       "latest": 25.399999618530273,
-      "change": 0.31879539546635316,
+      "change": 0.3819369302664799,
       "absolute": false
     }
   ],
@@ -878,8 +878,8 @@
       {
         "name": "gold",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -896,8 +896,8 @@
       {
         "name": "dxy",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -905,26 +905,26 @@
       {
         "name": "gvz",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
-        "coverage": 0.996
+        "coverage": 1.0
       },
       {
         "name": "fx",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
-        "coverage": 0.996
+        "coverage": 1.0
       },
       {
         "name": "ry",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -932,8 +932,8 @@
       {
         "name": "y2",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -941,8 +941,8 @@
       {
         "name": "nom10",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -950,8 +950,8 @@
       {
         "name": "vix",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -959,17 +959,17 @@
       {
         "name": "spx",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
-        "coverage": 0.996
+        "coverage": 1.0
       },
       {
         "name": "oil",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -977,17 +977,17 @@
       {
         "name": "gdx",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
-        "coverage": 0.996
+        "coverage": 1.0
       },
       {
         "name": "si",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -995,8 +995,8 @@
       {
         "name": "in_px",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -1004,17 +1004,17 @@
       {
         "name": "cnh",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
-        "coverage": 0.996
+        "coverage": 1.0
       },
       {
         "name": "sge",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -1022,26 +1022,26 @@
       {
         "name": "asia_ret",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
-        "coverage": 0.98
+        "coverage": 0.992
       },
       {
         "name": "us_ret",
         "status": "FRESH",
         "last_date": "2026-12-15",
         "age_days": 1,
-        "recent_filled": 10,
+        "recent_filled": 9,
         "recent_total": 10,
-        "coverage": 0.992
+        "coverage": 0.996
       },
       {
         "name": "cftc",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -1049,8 +1049,8 @@
       {
         "name": "oi",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -1058,11 +1058,11 @@
       {
         "name": "gl_etf",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
-        "coverage": 0.071
+        "coverage": 0.075
       },
       {
         "name": "in_etf",
@@ -1076,8 +1076,8 @@
       {
         "name": "asia_cum",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -1085,8 +1085,8 @@
       {
         "name": "us_cum",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -1094,8 +1094,8 @@
       {
         "name": "be10",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -1103,11 +1103,11 @@
       {
         "name": "sh_prem",
         "status": "FRESH",
-        "last_date": "2026-12-15",
-        "age_days": 1,
+        "last_date": "2026-12-16",
+        "age_days": 0,
         "recent_filled": 10,
         "recent_total": 10,
-        "coverage": 0.996
+        "coverage": 1.0
       }
     ],
     "critical_missing": [
@@ -1122,95 +1122,95 @@
     "available": 12,
     "missing": 0,
     "excluded": 2,
-    "bullish": 4,
-    "bearish": 3,
-    "neutral": 5,
+    "bullish": 5,
+    "bearish": 4,
+    "neutral": 3,
     "groups_available": 5,
-    "groups_confirmed": 1,
+    "groups_confirmed": 2,
     "conflicting": true,
     "note": "Signal strength and data reliability are separate. Missing or stale inputs can materially weaken interpretation."
   },
   "health": [
-    "gold: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
+    "gold: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
     "spot: MISSING, last observation NONE, 0/10 recent rows, 0% coverage",
-    "dxy: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
-    "gvz: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
-    "fx: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
-    "ry: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
-    "y2: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
-    "nom10: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
-    "vix: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
-    "spx: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
-    "oil: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
-    "gdx: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
-    "si: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
-    "in_px: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
-    "cnh: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
-    "sge: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
-    "asia_ret: FRESH, last observation 2026-12-15, 10/10 recent rows, 98% coverage",
-    "us_ret: FRESH, last observation 2026-12-15, 10/10 recent rows, 99% coverage",
-    "cftc: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
-    "oi: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
-    "gl_etf: FRESH, last observation 2026-12-15, 10/10 recent rows, 7% coverage",
+    "dxy: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
+    "gvz: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
+    "fx: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
+    "ry: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
+    "y2: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
+    "nom10: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
+    "vix: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
+    "spx: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
+    "oil: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
+    "gdx: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
+    "si: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
+    "in_px: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
+    "cnh: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
+    "sge: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
+    "asia_ret: FRESH, last observation 2026-12-16, 10/10 recent rows, 99% coverage",
+    "us_ret: FRESH, last observation 2026-12-15, 9/10 recent rows, 100% coverage",
+    "cftc: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
+    "oi: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
+    "gl_etf: FRESH, last observation 2026-12-16, 10/10 recent rows, 8% coverage",
     "in_etf: MISSING, last observation NONE, 0/10 recent rows, 0% coverage",
-    "asia_cum: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
-    "us_cum: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
-    "be10: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage",
-    "sh_prem: FRESH, last observation 2026-12-15, 10/10 recent rows, 100% coverage"
+    "asia_cum: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
+    "us_cum: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
+    "be10: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage",
+    "sh_prem: FRESH, last observation 2026-12-16, 10/10 recent rows, 100% coverage"
   ],
   "base_rates": {
     "since": "2000-08-30",
     "now": {
-      "from_high": -0.30208331133723454,
-      "vs200": -0.14333293288383386,
-      "rsi": 64.90950477863917
+      "from_high": -0.3038883838839641,
+      "vs200": -0.1441706819712133,
+      "rsi": 65.44170488725041
     },
     "rows": [
       {
         "name": "All days (baseline)",
-        "days": 6400,
+        "days": 6401,
         "episodes": 1,
         "1 month": {
-          "n": 6379,
-          "median": 0.007896826619828046,
-          "pos": 0.5681141244709202,
-          "p10": -0.049428267159037004,
-          "p90": 0.07019362237226043
+          "n": 6380,
+          "median": 0.007893897989786125,
+          "pos": 0.568025078369906,
+          "p10": -0.04941971410096522,
+          "p90": 0.07019033334627917
         },
         "3 months": {
-          "n": 6337,
-          "median": 0.027936094895661956,
-          "pos": 0.6378412498027458,
-          "p10": -0.06763416100481875,
-          "p90": 0.1343884343012064
+          "n": 6338,
+          "median": 0.027935261391142774,
+          "pos": 0.6377406121804986,
+          "p10": -0.06769062971123004,
+          "p90": 0.13438312110384296
         },
         "6 months": {
-          "n": 6274,
-          "median": 0.058927608718210345,
-          "pos": 0.7025820847943895,
-          "p10": -0.08811295256604817,
-          "p90": 0.20899176863193855
+          "n": 6275,
+          "median": 0.05892291345496847,
+          "pos": 0.7024701195219123,
+          "p10": -0.08819316705007857,
+          "p90": 0.20896691527578876
         },
         "12 months": {
-          "n": 6148,
-          "median": 0.11481974015788976,
-          "pos": 0.7423552374756018,
-          "p10": -0.07846706700981795,
-          "p90": 0.36841383975386305
+          "n": 6149,
+          "median": 0.11478597985141303,
+          "pos": 0.7422345096763702,
+          "p10": -0.07849091052712938,
+          "p90": 0.3683893907267372
         },
-        "further_drop_median": -0.03164014855228242,
-        "further_drop_worst10": -0.10662024075967175
+        "further_drop_median": -0.03164556887371062,
+        "further_drop_worst10": -0.10660952338468732
       },
       {
         "name": "20%+ below its 1-year high",
-        "days": 348,
+        "days": 349,
         "episodes": 6,
         "1 month": {
-          "n": 327,
-          "median": 0.007263539291041621,
-          "pos": 0.5382262996941896,
-          "p10": -0.07299793683901909,
-          "p90": 0.1088534434348687
+          "n": 328,
+          "median": 0.00712901179664116,
+          "pos": 0.5365853658536586,
+          "p10": -0.07298418732423513,
+          "p90": 0.1088138694168882
         },
         "3 months": {
           "n": 292,
@@ -1233,19 +1233,19 @@
           "p10": -0.09299644322338312,
           "p90": 0.41792035394079036
         },
-        "further_drop_median": -0.05120205988074111,
-        "further_drop_worst10": -0.13387394751079673
+        "further_drop_median": -0.05122182167371314,
+        "further_drop_worst10": -0.1338240496599552
       },
       {
         "name": "10%+ below its 200-day average",
-        "days": 224,
+        "days": 225,
         "episodes": 6,
         "1 month": {
-          "n": 203,
-          "median": 0.021758876820298756,
-          "pos": 0.6009852216748769,
-          "p10": -0.0736054573017642,
-          "p90": 0.11247864799297945
+          "n": 204,
+          "median": 0.021311722637384567,
+          "pos": 0.5980392156862745,
+          "p10": -0.07353982938000904,
+          "p90": 0.11235883904179571
         },
         "3 months": {
           "n": 190,
@@ -1268,8 +1268,8 @@
           "p10": -0.09812424921340679,
           "p90": 0.47621362477935364
         },
-        "further_drop_median": -0.05013119177974362,
-        "further_drop_worst10": -0.13633532671666027
+        "further_drop_median": -0.05025839024264023,
+        "further_drop_worst10": -0.13603359896666414
       },
       {
         "name": "Oversold (RSI below 30)",
@@ -1308,14 +1308,14 @@
       },
       {
         "name": "20%+ below high AND 10%+ below 200-day",
-        "days": 200,
+        "days": 201,
         "episodes": 4,
         "1 month": {
-          "n": 179,
-          "median": 0.02187763116088348,
-          "pos": 0.6145251396648045,
-          "p10": -0.080990833377619,
-          "p90": 0.11613143743059516
+          "n": 180,
+          "median": 0.02181825399059112,
+          "pos": 0.6111111111111112,
+          "p10": -0.08087614788889934,
+          "p90": 0.11555793113574561
         },
         "3 months": {
           "n": 166,
@@ -1338,28 +1338,28 @@
           "p10": -0.08460332398140932,
           "p90": 0.4902997254080938
         },
-        "further_drop_median": -0.05013119177974362,
-        "further_drop_worst10": -0.1296288396378676
+        "further_drop_median": -0.05025839024264023,
+        "further_drop_worst10": -0.12961633717857435
       }
     ]
   },
   "backtest": {
     "days": 190,
     "horizon": 10,
-    "base_avg": -0.014995039653506362,
-    "base_hit": 0.3263157894736842,
+    "base_avg": -0.014800705578488704,
+    "base_hit": 0.33157894736842103,
     "rows": [
       {
         "key": "gold",
         "name": "Gold price",
         "candidate": false,
-        "n_green": 49,
+        "n_green": 50,
         "n_red": 84,
-        "green_avg": -0.010956443238639655,
+        "green_avg": -0.010610123710223702,
         "red_avg": -0.005843768508899942,
-        "green_hit": 0.3673469387755102,
+        "green_hit": 0.38,
         "red_hit": 0.40476190476190477,
-        "edge": -0.0051126747297397124,
+        "edge": -0.00476635520132376,
         "verdict": "no clear edge"
       },
       {
@@ -1369,10 +1369,10 @@
         "n_green": 32,
         "n_red": 82,
         "green_avg": -0.003576152746648683,
-        "red_avg": -0.025055874027760563,
+        "red_avg": -0.024605587756378194,
         "green_hit": 0.34375,
-        "red_hit": 0.2926829268292683,
-        "edge": 0.02147972128111188,
+        "red_hit": 0.3048780487804878,
+        "edge": 0.02102943500972951,
         "verdict": "no clear edge"
       },
       {
@@ -1394,11 +1394,11 @@
         "candidate": false,
         "n_green": 113,
         "n_red": 72,
-        "green_avg": -0.016675133694000855,
+        "green_avg": -0.016348377284679128,
         "red_avg": -0.013063596110409411,
-        "green_hit": 0.30973451327433627,
+        "green_hit": 0.3185840707964602,
         "red_hit": 0.3472222222222222,
-        "edge": -0.003611537583591444,
+        "edge": -0.0032847811742697172,
         "verdict": "no clear edge"
       },
       {
@@ -1408,10 +1408,10 @@
         "n_green": 60,
         "n_red": 9,
         "green_avg": -0.018077159448440173,
-        "red_avg": -0.019922236746136343,
+        "red_avg": -0.019030943577586588,
         "green_hit": 0.26666666666666666,
         "red_hit": 0.2222222222222222,
-        "edge": 0.0018450772976961703,
+        "edge": 0.000953784129146415,
         "verdict": "too few observations"
       },
       {
@@ -1444,26 +1444,26 @@
         "key": "fx",
         "name": "USD/INR",
         "candidate": false,
-        "n_green": 115,
+        "n_green": 116,
         "n_red": 32,
-        "green_avg": -0.014396618536452256,
+        "green_avg": -0.014148534137869859,
         "red_avg": -0.002842994954907349,
-        "green_hit": 0.3565217391304348,
+        "green_hit": 0.3620689655172414,
         "red_hit": 0.40625,
-        "edge": -0.011553623581544907,
+        "edge": -0.01130553918296251,
         "verdict": "no clear edge"
       },
       {
         "key": "gvz",
         "name": "Gold volatility (added)",
         "candidate": false,
-        "n_green": 89,
+        "n_green": 90,
         "n_red": 27,
-        "green_avg": -0.02277590268638199,
+        "green_avg": -0.022452175621175987,
         "red_avg": 0.015047903125956764,
-        "green_hit": 0.21348314606741572,
+        "green_hit": 0.2222222222222222,
         "red_hit": 0.5925925925925926,
-        "edge": -0.037823805812338754,
+        "edge": -0.03750007874713275,
         "verdict": "backwards"
       },
       {
@@ -1496,52 +1496,52 @@
         "key": "asia_cum",
         "name": "Asia-session gold (early read)",
         "candidate": false,
-        "n_green": 88,
-        "n_red": 83,
-        "green_avg": -0.020108058754720007,
-        "red_avg": -0.0061548247322825485,
-        "green_hit": 0.3068181818181818,
-        "red_hit": 0.37349397590361444,
-        "edge": -0.013953234022437458,
+        "n_green": 84,
+        "n_red": 89,
+        "green_avg": -0.02240758425815931,
+        "red_avg": -0.003840032703035323,
+        "green_hit": 0.2857142857142857,
+        "red_hit": 0.4044943820224719,
+        "edge": -0.01856755155512399,
         "verdict": "no clear edge"
       },
       {
         "key": "sh_prem",
         "name": "Shanghai premium (added)",
         "candidate": false,
-        "n_green": 95,
-        "n_red": 91,
-        "green_avg": -0.014060396081430119,
-        "red_avg": -0.016332235508553648,
-        "green_hit": 0.3368421052631579,
-        "red_hit": 0.31868131868131866,
-        "edge": 0.0022718394271235287,
+        "n_green": 94,
+        "n_red": 92,
+        "green_avg": -0.013884826453879406,
+        "red_avg": -0.016085585848871996,
+        "green_hit": 0.3404255319148936,
+        "red_hit": 0.32608695652173914,
+        "edge": 0.0022007593949925908,
         "verdict": "no clear edge"
       },
       {
         "key": "cnh",
         "name": "Yuan (USD/CNY, added)",
         "candidate": false,
-        "n_green": 32,
+        "n_green": 31,
         "n_red": 3,
-        "green_avg": -0.02906572900996917,
+        "green_avg": -0.02927616212144401,
         "red_avg": -0.10720671001154607,
-        "green_hit": 0.1875,
+        "green_hit": 0.1935483870967742,
         "red_hit": 0.0,
-        "edge": 0.0781409810015769,
+        "edge": 0.07793054789010206,
         "verdict": "too few observations"
       },
       {
         "key": "c_miners",
         "name": "Candidate: gold miners beating gold",
         "candidate": true,
-        "n_green": 65,
-        "n_red": 92,
-        "green_avg": -0.010468933682033483,
-        "red_avg": -0.0182354570770993,
-        "green_hit": 0.36923076923076925,
-        "red_hit": 0.33695652173913043,
-        "edge": 0.007766523395065816,
+        "n_green": 66,
+        "n_red": 91,
+        "green_avg": -0.010092416933834404,
+        "red_avg": -0.018188129104822925,
+        "green_hit": 0.3787878787878788,
+        "red_hit": 0.34065934065934067,
+        "edge": 0.008095712170988522,
         "verdict": "no clear edge"
       },
       {
@@ -1549,12 +1549,12 @@
         "name": "Candidate: silver beating gold",
         "candidate": true,
         "n_green": 47,
-        "n_red": 97,
+        "n_red": 96,
         "green_avg": -0.023271616843186856,
-        "red_avg": -0.008948317207150357,
+        "red_avg": -0.008723154458566537,
         "green_hit": 0.2553191489361702,
-        "red_hit": 0.3917525773195876,
-        "edge": -0.014323299636036499,
+        "red_hit": 0.3958333333333333,
+        "edge": -0.014548462384620318,
         "verdict": "no clear edge"
       },
       {
@@ -1588,25 +1588,25 @@
         "name": "Candidate: oil falling",
         "candidate": true,
         "n_green": 72,
-        "n_red": 79,
+        "n_red": 78,
         "green_avg": -0.022261389007748787,
-        "red_avg": -0.012655894057398616,
+        "red_avg": -0.012529145230515916,
         "green_hit": 0.3055555555555556,
-        "red_hit": 0.3670886075949367,
-        "edge": -0.009605494950350171,
+        "red_hit": 0.3717948717948718,
+        "edge": -0.009732243777232872,
         "verdict": "no clear edge"
       },
       {
         "key": "c_vix",
         "name": "Candidate: VIX (stress) falling",
         "candidate": true,
-        "n_green": 37,
-        "n_red": 49,
-        "green_avg": -0.006381766441728906,
-        "red_avg": -0.02157038657145508,
-        "green_hit": 0.32432432432432434,
-        "red_hit": 0.3877551020408163,
-        "edge": 0.015188620129726176,
+        "n_green": 38,
+        "n_red": 48,
+        "green_avg": -0.005835373332759572,
+        "red_avg": -0.021550138321813534,
+        "green_hit": 0.34210526315789475,
+        "red_hit": 0.3958333333333333,
+        "edge": 0.015714764989053963,
         "verdict": "no clear edge"
       },
       {
@@ -1651,7 +1651,7 @@
     "p12": 0.44025157232704404,
     "med3": 0.022147803732301186,
     "med12": -0.014279115564677314,
-    "days": 200,
+    "days": 201,
     "episodes": 4
   },
   "confidence": {
@@ -1659,7 +1659,7 @@
     "helps": 0,
     "tested": 8
   },
-  "updated_utc": "2026-12-16 03:22",
+  "updated_utc": "2026-12-16 05:57",
   "log": [
     "OK   gold GC=F",
     "FAIL spot gold XAUUSD=X: ValueError: empty series",
