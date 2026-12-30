@@ -1,7 +1,7 @@
 {
   "short": "UNCONFIRMED",
   "msg": "The available indicators do not yet confirm stabilisation.",
-  "trend": "Gold is down 4.6% over the last 2 weeks; it is still making new lows.",
+  "trend": "Gold is down 4.8% over the last 2 weeks; it is still making new lows.",
   "verdict": "WAIT: outlook has not improved yet",
   "overall": 0.25,
   "improving": 2,
@@ -46,8 +46,8 @@
       "key": "gold",
       "name": "Gold price",
       "group": "Price & positioning",
-      "latest": 3566.699951171875,
-      "change": -0.04585220887793806,
+      "latest": 3557.199951171875,
+      "change": -0.048393606847980775,
       "score": 0,
       "why": "Stops making lower lows and holds a recovery",
       "fmt": "usd",
@@ -93,7 +93,7 @@
         3646.7,
         3603.1001,
         3564.2,
-        3566.7
+        3557.2
       ],
       "excluded": false
     },
@@ -101,8 +101,8 @@
       "key": "dxy",
       "name": "US dollar",
       "group": "Dollar & rates",
-      "latest": 106.89399719238281,
-      "change": 0.011104766913772934,
+      "latest": 106.81199645996094,
+      "change": 0.010329126245261167,
       "score": 0,
       "why": "Sustained weakening",
       "fmt": "num2",
@@ -148,7 +148,7 @@
         106.06,
         106.4,
         106.81,
-        106.894
+        106.812
       ],
       "excluded": false
     },
@@ -431,8 +431,8 @@
       "key": "fx",
       "name": "USD/INR",
       "group": "India-specific",
-      "latest": 93.69000244140625,
-      "change": 0.014220066799031317,
+      "latest": 93.67500305175781,
+      "change": 0.01405769427715331,
       "score": 0,
       "why": "No sudden rupee weakness",
       "fmt": "num2",
@@ -478,7 +478,7 @@
         92.849,
         92.8391,
         93.4999,
-        93.69
+        93.675
       ],
       "excluded": false
     },
@@ -486,8 +486,8 @@
       "key": "gvz",
       "name": "Gold volatility (added)",
       "group": "Price & positioning",
-      "latest": 27.0,
-      "change": -0.02877695176315176,
+      "latest": 27.079999923706055,
+      "change": -0.02589925658683656,
       "score": 1,
       "why": "Calming: below 1-month average, not rising",
       "fmt": "num1",
@@ -533,7 +533,7 @@
         25.59,
         26.65,
         27.0,
-        27.0
+        27.08
       ],
       "excluded": true
     },
@@ -630,8 +630,8 @@
       "key": "sh_prem",
       "name": "Shanghai premium (added)",
       "group": "Asia (early read)",
-      "latest": 12.505130956144058,
-      "change": 9.63393360392729,
+      "latest": 22.112885141075367,
+      "change": 19.2416877888586,
       "score": 1,
       "why": "Premium rising / back above zero = Chinese physical demand returning",
       "fmt": "usd1",
@@ -677,7 +677,7 @@
         -2.5733,
         -3.7371,
         48.8937,
-        12.5051
+        22.1129
       ],
       "excluded": false
     },
@@ -685,8 +685,8 @@
       "key": "cnh",
       "name": "Yuan (USD/CNY, added)",
       "group": "Asia (early read)",
-      "latest": 6.652500152587891,
-      "change": -0.007859577818638552,
+      "latest": 6.652299880981445,
+      "change": -0.007889445921098193,
       "score": 1,
       "why": "Yuan stable or strengthening supports Chinese gold buying",
       "fmt": "num4",
@@ -732,21 +732,21 @@
         6.7052,
         6.7052,
         6.7052,
-        6.6525
+        6.6523
       ],
       "excluded": false
     }
   ],
-  "parity": 127258.15698847573,
+  "parity": 126898.88225946238,
   "rates": {
-    "gold_usd": 3566.699951171875,
-    "usdinr": 93.69000244140625,
+    "gold_usd": 3557.199951171875,
+    "usdinr": 93.67500305175781,
     "source": "gold futures",
-    "base24": 10743.618150145692,
-    "p24_ex": 12355.160872667546,
-    "p22_ex": 11444.268191038842,
-    "p22_gst": 11787.596236770007,
-    "p22_all": 11787.596236770007,
+    "base24": 10713.286809578925,
+    "p24_ex": 12320.279831015763,
+    "p22_ex": 11411.958778028375,
+    "p22_gst": 11754.317541369226,
+    "p22_all": 11754.317541369226,
     "duty": 0.15,
     "gst": 0.03,
     "making": 0.0,
@@ -822,14 +822,14 @@
     }
   ],
   "context": {
-    "gold": 3566.699951171875,
-    "from_high": -0.3293659715960666,
-    "range_pos": 0.028452606116541875,
-    "vs50": -0.06491166541224647,
-    "vs200": -0.1624293523074828,
-    "inr": 11444.268191038842,
-    "inr_chg10": -0.030252797550186172,
-    "inr_pos": 0.07717880932407885
+    "gold": 3557.199951171875,
+    "from_high": -0.33115222313307746,
+    "range_pos": 0.023183609998960065,
+    "vs50": -0.06735584053488053,
+    "vs200": -0.16465092609500964,
+    "inr": 11411.958778028375,
+    "inr_chg10": -0.03299058404353572,
+    "inr_pos": 0.06542537828241031
   },
   "drivers": [
     {
@@ -849,22 +849,22 @@
     {
       "name": "Oil (WTI, US$)",
       "unit": "$",
-      "latest": 77.68000030517578,
-      "change": 0.02103047365422106,
+      "latest": 76.95999908447266,
+      "change": 0.011566735439519471,
       "absolute": false
     },
     {
       "name": "S&P 500",
       "unit": "",
-      "latest": 7393.39990234375,
-      "change": 0.07252380433616956,
+      "latest": 7368.22021484375,
+      "change": 0.06887111212606256,
       "absolute": false
     },
     {
       "name": "VIX (equity stress)",
       "unit": "",
-      "latest": 15.6899995803833,
-      "change": -0.38228347181010014,
+      "latest": 15.430000305175781,
+      "change": -0.39251966390113624,
       "absolute": false
     }
   ],
@@ -1031,11 +1031,11 @@
       {
         "name": "us_ret",
         "status": "FRESH",
-        "last_date": "2026-12-29",
-        "age_days": 1,
-        "recent_filled": 9,
+        "last_date": "2026-12-30",
+        "age_days": 0,
+        "recent_filled": 10,
         "recent_total": 10,
-        "coverage": 0.988
+        "coverage": 0.992
       },
       {
         "name": "cftc",
@@ -1148,7 +1148,7 @@
     "cnh: FRESH, last observation 2026-12-30, 10/10 recent rows, 100% coverage",
     "sge: FRESH, last observation 2026-12-30, 10/10 recent rows, 100% coverage",
     "asia_ret: FRESH, last observation 2026-12-30, 10/10 recent rows, 98% coverage",
-    "us_ret: FRESH, last observation 2026-12-29, 9/10 recent rows, 99% coverage",
+    "us_ret: FRESH, last observation 2026-12-30, 10/10 recent rows, 99% coverage",
     "cftc: FRESH, last observation 2026-12-30, 10/10 recent rows, 100% coverage",
     "oi: FRESH, last observation 2026-12-30, 10/10 recent rows, 100% coverage",
     "gl_etf: FRESH, last observation 2026-12-30, 10/10 recent rows, 11% coverage",
@@ -1161,9 +1161,9 @@
   "base_rates": {
     "since": "2000-08-30",
     "now": {
-      "from_high": -0.33038129621303836,
-      "vs200": -0.16369211270220774,
-      "rsi": 30.218782806778265
+      "from_high": -0.33143426284944766,
+      "vs200": -0.16500170543412318,
+      "rsi": 29.942942326303992
     },
     "rows": [
       {
@@ -1273,7 +1273,7 @@
       },
       {
         "name": "Oversold (RSI below 30)",
-        "days": 603,
+        "days": 604,
         "episodes": 27,
         "1 month": {
           "n": 602,
@@ -1346,7 +1346,7 @@
   "backtest": {
     "days": 190,
     "horizon": 10,
-    "base_avg": -0.011179210496538104,
+    "base_avg": -0.011192586275327803,
     "base_hit": 0.3263157894736842,
     "rows": [
       {
@@ -1369,10 +1369,10 @@
         "n_green": 32,
         "n_red": 81,
         "green_avg": -0.003576152746648683,
-        "red_avg": -0.015797390168110985,
+        "red_avg": -0.015828765451691755,
         "green_hit": 0.34375,
         "red_hit": 0.2962962962962963,
-        "edge": 0.012221237421462302,
+        "edge": 0.012252612705043072,
         "verdict": "no clear edge"
       },
       {
@@ -1381,11 +1381,11 @@
         "candidate": false,
         "n_green": 38,
         "n_red": 95,
-        "green_avg": -0.025482053588111217,
+        "green_avg": -0.025548932482059708,
         "red_avg": -0.00659857655909511,
         "green_hit": 0.15789473684210525,
         "red_hit": 0.35789473684210527,
-        "edge": -0.018883477029016108,
+        "edge": -0.0189503559229646,
         "verdict": "backwards"
       },
       {
@@ -1394,11 +1394,11 @@
         "candidate": false,
         "n_green": 108,
         "n_red": 76,
-        "green_avg": -0.008957889819762047,
+        "green_avg": -0.008981421282447626,
         "red_avg": -0.014533553583697387,
         "green_hit": 0.32407407407407407,
         "red_hit": 0.32894736842105265,
-        "edge": 0.00557566376393534,
+        "edge": 0.005552132301249761,
         "verdict": "no clear edge"
       },
       {
@@ -1446,11 +1446,11 @@
         "candidate": false,
         "n_green": 120,
         "n_red": 30,
-        "green_avg": -0.01218712860235427,
+        "green_avg": -0.012208306918771294,
         "red_avg": 0.0016202299530899615,
         "green_hit": 0.3416666666666667,
         "red_hit": 0.43333333333333335,
-        "edge": -0.013807358555444233,
+        "edge": -0.013828536871861256,
         "verdict": "no clear edge"
       },
       {
@@ -1459,11 +1459,11 @@
         "candidate": false,
         "n_green": 86,
         "n_red": 27,
-        "green_avg": -0.015696724984016718,
+        "green_avg": -0.015726276123203257,
         "red_avg": 0.015047903125956764,
         "green_hit": 0.22093023255813954,
         "red_hit": 0.5925925925925926,
-        "edge": -0.03074462810997348,
+        "edge": -0.03077417924916002,
         "verdict": "backwards"
       },
       {
@@ -1499,10 +1499,10 @@
         "n_green": 78,
         "n_red": 93,
         "green_avg": -0.009264220140083237,
-        "red_avg": -0.008954224864993013,
+        "red_avg": -0.008981551724885945,
         "green_hit": 0.34615384615384615,
         "red_hit": 0.3333333333333333,
-        "edge": -0.0003099952750902236,
+        "edge": -0.0002826684151972913,
         "verdict": "no clear edge"
       },
       {
@@ -1512,10 +1512,10 @@
         "n_green": 94,
         "n_red": 92,
         "green_avg": -0.011554875971861452,
-        "red_avg": -0.01098701280255758,
+        "red_avg": -0.011014636693536306,
         "green_hit": 0.3404255319148936,
         "red_hit": 0.31521739130434784,
-        "edge": -0.0005678631693038713,
+        "edge": -0.0005402392783251456,
         "verdict": "no clear edge"
       },
       {
@@ -1538,10 +1538,10 @@
         "n_green": 70,
         "n_red": 84,
         "green_avg": -0.011550503391857416,
-        "red_avg": -0.008459544326138182,
+        "red_avg": -0.008489799063876785,
         "green_hit": 0.34285714285714286,
         "red_hit": 0.36904761904761907,
-        "edge": -0.0030909590657192346,
+        "edge": -0.0030607043279806314,
         "verdict": "no clear edge"
       },
       {
@@ -1551,10 +1551,10 @@
         "n_green": 45,
         "n_red": 97,
         "green_avg": -0.015019689921934283,
-        "red_avg": -0.007033295279915069,
+        "red_avg": -0.007059495258987674,
         "green_hit": 0.26666666666666666,
         "red_hit": 0.3917525773195876,
-        "edge": -0.007986394642019215,
+        "edge": -0.00796019466294661,
         "verdict": "no clear edge"
       },
       {
@@ -1563,11 +1563,11 @@
         "candidate": true,
         "n_green": 26,
         "n_red": 72,
-        "green_avg": -0.012759094635545164,
+        "green_avg": -0.012856840711316039,
         "red_avg": -0.010698448912499088,
         "green_hit": 0.38461538461538464,
         "red_hit": 0.2777777777777778,
-        "edge": -0.002060645723046076,
+        "edge": -0.002158391798816951,
         "verdict": "no clear edge"
       },
       {
@@ -1577,10 +1577,10 @@
         "n_green": 30,
         "n_red": 55,
         "green_avg": -0.012730173722760056,
-        "red_avg": -0.027211196648712018,
+        "red_avg": -0.027257403884530972,
         "green_hit": 0.3,
         "red_hit": 0.2727272727272727,
-        "edge": 0.014481022925951962,
+        "edge": 0.014527230161770916,
         "verdict": "no clear edge"
       },
       {
@@ -1589,11 +1589,11 @@
         "candidate": true,
         "n_green": 75,
         "n_red": 69,
-        "green_avg": -0.022936214264579355,
+        "green_avg": -0.02297009957084659,
         "red_avg": 0.0006823821587590911,
         "green_hit": 0.29333333333333333,
         "red_hit": 0.42028985507246375,
-        "edge": -0.023618596423338446,
+        "edge": -0.02365248172960568,
         "verdict": "no clear edge"
       },
       {
@@ -1603,10 +1603,10 @@
         "n_green": 43,
         "n_red": 43,
         "green_avg": -0.009631754262260926,
-        "red_avg": -0.005384544963989639,
+        "red_avg": -0.005443647242362726,
         "green_hit": 0.27906976744186046,
         "red_hit": 0.4418604651162791,
-        "edge": -0.004247209298271287,
+        "edge": -0.0041881070198982,
         "verdict": "no clear edge"
       },
       {
@@ -1616,10 +1616,10 @@
         "n_green": 44,
         "n_red": 30,
         "green_avg": -0.005572375860949807,
-        "red_avg": 0.015448924064059984,
+        "red_avg": 0.015364210798391894,
         "green_hit": 0.3181818181818182,
         "red_hit": 0.6666666666666666,
-        "edge": -0.02102129992500979,
+        "edge": -0.0209365866593417,
         "verdict": "backwards"
       }
     ],
@@ -1659,7 +1659,7 @@
     "helps": 0,
     "tested": 8
   },
-  "updated_utc": "2026-12-30 09:42",
+  "updated_utc": "2026-12-30 15:41",
   "log": [
     "OK   gold GC=F",
     "FAIL spot gold XAUUSD=X: ValueError: empty series",
