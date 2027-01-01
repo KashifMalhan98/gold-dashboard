@@ -566,7 +566,7 @@
       "headlines": [
         "Gold price in India vs global markets: Why Indian investors lost less | Explained - Livemint",
         "EXPLAINED | Gold Prices Are Heading for Their Worst Year Since 2013. Why Has the Fall Been Smaller in India? - Open Magazine",
-        "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not base case in 2027 - bfsi.economictimes.indiatimes.com",
+        "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not ba.. - bfsi.economictimes.indiatimes.com",
         "Budget 2027: Holding Gold Or Silver ETFs? How One Customs Duty Change Could Move Your Returns Overnight - NDTV Profit"
       ],
       "excluded": false
@@ -1103,8 +1103,7 @@
     "failed_sources": [
       "FAIL spot gold XAUUSD=X: ValueError: empty series",
       "FAIL real yield (FRED, else US Treasury): HTTPError: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2027&page&_format=csv",
-      "FAIL US 2y and 10y nominal yields (Treasury): HTTPError: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_yield_curve&field_tdr_date_value=2027&page&_format=csv",
-      "FAIL Reuters Asia Gold headlines: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Asia+Gold%22+Reuters+physical+gold+India+discount+when%3A14d&hl=en-IN&gl=IN&ceid=IN%3Aen"
+      "FAIL US 2y and 10y nominal yields (Treasury): HTTPError: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_yield_curve&field_tdr_date_value=2027&page&_format=csv"
     ]
   },
   "diagnostics": {
@@ -1648,7 +1647,7 @@
     "helps": 0,
     "tested": 7
   },
-  "updated_utc": "2027-01-01 10:01",
+  "updated_utc": "2027-01-01 16:15",
   "log": [
     "OK   gold GC=F",
     "FAIL spot gold XAUUSD=X: ValueError: empty series",
@@ -1671,7 +1670,7 @@
     "OK   global ETF GLD shares outstanding (daily snapshot)",
     "OK   policy news (Google News RSS)",
     "OK   IBJA official rates (ibjarates.com)",
-    "FAIL Reuters Asia Gold headlines: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Asia+Gold%22+Reuters+physical+gold+India+discount+when%3A14d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+    "OK   Reuters Asia Gold headlines",
     "OK   data quality report",
     "OK   gold long history (25y) GC=F",
     "OK   25-year base rates",
