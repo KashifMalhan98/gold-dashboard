@@ -3,11 +3,11 @@
   "msg": "The available indicators do not yet confirm stabilisation.",
   "trend": "Gold is down 1.2% over the last 2 weeks; it is still making new lows.",
   "verdict": "WAIT: outlook has not improved yet",
-  "overall": 0.4090909090909091,
-  "improving": 3,
+  "overall": 0.45454545454545453,
+  "improving": 4,
   "scored": 11,
   "total": 12,
-  "confirmed": 0,
+  "confirmed": 1,
   "needed": 3,
   "groups": [
     {
@@ -30,7 +30,7 @@
     },
     {
       "name": "India-specific",
-      "score": 0.5,
+      "score": 0.6666666666666666,
       "n": 3,
       "total": 3
     },
@@ -557,7 +557,7 @@
       "group": "India-specific",
       "latest": null,
       "change": null,
-      "score": 0.5,
+      "score": 1.0,
       "why": "Clarity on import duty",
       "fmt": "text",
       "chg_fmt": "none",
@@ -1110,11 +1110,11 @@
     "available": 11,
     "missing": 1,
     "excluded": 2,
-    "bullish": 3,
+    "bullish": 4,
     "bearish": 5,
-    "neutral": 3,
+    "neutral": 2,
     "groups_available": 5,
-    "groups_confirmed": 0,
+    "groups_confirmed": 1,
     "conflicting": true,
     "note": "Signal strength and data reliability are separate. Missing or stale inputs can materially weaken interpretation."
   },
@@ -1647,7 +1647,7 @@
     "helps": 0,
     "tested": 7
   },
-  "updated_utc": "2027-01-01 16:15",
+  "updated_utc": "2027-01-01 19:51",
   "log": [
     "OK   gold GC=F",
     "FAIL spot gold XAUUSD=X: ValueError: empty series",
