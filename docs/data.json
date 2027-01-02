@@ -3,11 +3,11 @@
   "msg": "The available indicators do not yet confirm stabilisation.",
   "trend": "Gold is down 1.2% over the last 2 weeks; it is still making new lows.",
   "verdict": "WAIT: outlook has not improved yet",
-  "overall": 0.45454545454545453,
-  "improving": 4,
+  "overall": 0.4090909090909091,
+  "improving": 3,
   "scored": 11,
   "total": 12,
-  "confirmed": 1,
+  "confirmed": 0,
   "needed": 3,
   "groups": [
     {
@@ -30,7 +30,7 @@
     },
     {
       "name": "India-specific",
-      "score": 0.6666666666666666,
+      "score": 0.5,
       "n": 3,
       "total": 3
     },
@@ -557,7 +557,7 @@
       "group": "India-specific",
       "latest": null,
       "change": null,
-      "score": 1.0,
+      "score": 0.5,
       "why": "Clarity on import duty",
       "fmt": "text",
       "chg_fmt": "none",
@@ -567,7 +567,7 @@
         "Gold price in India vs global markets: Why Indian investors lost less | Explained - Livemint",
         "EXPLAINED | Gold Prices Are Heading for Their Worst Year Since 2013. Why Has the Fall Been Smaller in India? - Open Magazine",
         "Gold's record rally reshapes Indian buying trends in 2026; experts see Rs 2 lakh/10gm as possible but not ba.. - bfsi.economictimes.indiatimes.com",
-        "Budget 2027: Holding Gold Or Silver ETFs? How One Customs Duty Change Could Move Your Returns Overnight - NDTV Profit"
+        "India cuts import duties on UK whisky, beer, rum and gin under trade deal - The Economic Times"
       ],
       "excluded": false
     },
@@ -753,10 +753,10 @@
     "local_premium": 0.00010768158693622021,
     "calibrated": true,
     "ibja": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "session": "PM",
-      "p916_g": 11291.7,
-      "p999_g": 12327.2
+      "p916_g": 11343.8,
+      "p999_g": 12384.1
     }
   },
   "n_all": 14,
@@ -865,7 +865,7 @@
         "name": "gold",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -883,7 +883,7 @@
         "name": "dxy",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -892,7 +892,7 @@
         "name": "gvz",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -901,7 +901,7 @@
         "name": "fx",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -937,7 +937,7 @@
         "name": "vix",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -946,7 +946,7 @@
         "name": "spx",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -955,7 +955,7 @@
         "name": "oil",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -964,7 +964,7 @@
         "name": "gdx",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -973,7 +973,7 @@
         "name": "si",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -982,7 +982,7 @@
         "name": "in_px",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -991,7 +991,7 @@
         "name": "cnh",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -1000,7 +1000,7 @@
         "name": "sge",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -1009,7 +1009,7 @@
         "name": "asia_ret",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 0.992
@@ -1018,7 +1018,7 @@
         "name": "us_ret",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -1027,7 +1027,7 @@
         "name": "cftc",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -1036,7 +1036,7 @@
         "name": "oi",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -1045,7 +1045,7 @@
         "name": "gl_etf",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 0.116
@@ -1063,7 +1063,7 @@
         "name": "asia_cum",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -1072,7 +1072,7 @@
         "name": "us_cum",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -1090,7 +1090,7 @@
         "name": "sh_prem",
         "status": "FRESH",
         "last_date": "2026-12-31",
-        "age_days": 1,
+        "age_days": 2,
         "recent_filled": 10,
         "recent_total": 10,
         "coverage": 1.0
@@ -1110,11 +1110,11 @@
     "available": 11,
     "missing": 1,
     "excluded": 2,
-    "bullish": 4,
+    "bullish": 3,
     "bearish": 5,
-    "neutral": 2,
+    "neutral": 3,
     "groups_available": 5,
-    "groups_confirmed": 1,
+    "groups_confirmed": 0,
     "conflicting": true,
     "note": "Signal strength and data reliability are separate. Missing or stale inputs can materially weaken interpretation."
   },
@@ -1647,7 +1647,7 @@
     "helps": 0,
     "tested": 7
   },
-  "updated_utc": "2027-01-01 19:51",
+  "updated_utc": "2027-01-02 09:28",
   "log": [
     "OK   gold GC=F",
     "FAIL spot gold XAUUSD=X: ValueError: empty series",
